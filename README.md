@@ -93,7 +93,7 @@ GNSS receiver firmware
   - `C` · ⭐ 1 · 🍴 0 · updated `2023-07-23`
 
 - [RTK_Main](https://github.com/NewNoob2002/RTK_Main) — No description yet.
-  - `C++` · ⭐ 0 · 🍴 0 · updated `2026-12-10`
+  - `C++` · ⭐ 0 · 🍴 0 · updated `2026-12-11`
 
 <!-- AUTO-GENERATED-PROJECTS:END -->
 
@@ -105,18 +105,18 @@ GNSS receiver firmware
 
 | Item | Value |
 | --- | ---: |
-| Public repositories | 62 |
-| Featured repositories | 32 |
+| Public repositories | 63 |
+| Featured repositories | 33 |
 | Total stars | 7 |
 | Total forks | 1 |
 | Followers | 4 |
 | Following | 22 |
 
-**Main languages:** C, Python, C++, Makefile, Rust
+**Main languages:** C, Python, C++, Makefile, Go
 
 **Focus:** Embedded firmware · GNSS / RTK · MCU · RTOS · Linux tooling
 
-_Last updated: 2026-12-10 14:28 UTC_
+_Last updated: 2026-12-11 15:08 UTC_
 
 <!-- AUTO-GENERATED-STATS:END -->
 
