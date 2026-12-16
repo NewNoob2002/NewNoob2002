@@ -116,7 +116,7 @@ GNSS receiver firmware
 
 **Focus:** Embedded firmware · GNSS / RTK · MCU · RTOS · Linux tooling
 
-_Last updated: 2026-12-15 19:33 UTC_
+_Last updated: 2026-12-16 11:44 UTC_
 
 <!-- AUTO-GENERATED-STATS:END -->
 
