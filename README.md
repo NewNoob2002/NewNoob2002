@@ -81,7 +81,7 @@ GNSS receiver firmware
   - `Makefile` · ⭐ 3 · 🍴 1 · updated `2023-08-22`
 
 - [GNSS_Panel](https://github.com/NewNoob2002/GNSS_Panel) — No description yet.
-  - `C` · ⭐ 1 · 🍴 0 · updated `2026-11-04`
+  - `C` · ⭐ 1 · 🍴 0 · updated `2026-12-17`
 
 - [embedSkills](https://github.com/NewNoob2002/embedSkills) — No description yet.
   - `Python` · ⭐ 1 · 🍴 0 · updated `2026-07-27`
@@ -93,7 +93,7 @@ GNSS receiver firmware
   - `C` · ⭐ 1 · 🍴 0 · updated `2023-07-23`
 
 - [RTK_Main](https://github.com/NewNoob2002/RTK_Main) — No description yet.
-  - `C++` · ⭐ 0 · 🍴 0 · updated `2026-12-15`
+  - `C++` · ⭐ 0 · 🍴 0 · updated `2026-12-17`
 
 <!-- AUTO-GENERATED-PROJECTS:END -->
 
@@ -116,7 +116,7 @@ GNSS receiver firmware
 
 **Focus:** Embedded firmware · GNSS / RTK · MCU · RTOS · Linux tooling
 
-_Last updated: 2026-12-16 11:44 UTC_
+_Last updated: 2026-12-17 05:54 UTC_
 
 <!-- AUTO-GENERATED-STATS:END -->
 
