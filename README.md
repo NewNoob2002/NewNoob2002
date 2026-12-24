@@ -81,7 +81,7 @@ GNSS receiver firmware
   - `Makefile` · ⭐ 3 · 🍴 1 · updated `2023-08-22`
 
 - [GNSS_Panel](https://github.com/NewNoob2002/GNSS_Panel) — No description yet.
-  - `C++` · ⭐ 1 · 🍴 0 · updated `2026-12-22`
+  - `C++` · ⭐ 1 · 🍴 0 · updated `2026-12-23`
 
 - [embedSkills](https://github.com/NewNoob2002/embedSkills) — No description yet.
   - `Python` · ⭐ 1 · 🍴 0 · updated `2026-07-27`
@@ -92,8 +92,8 @@ GNSS receiver firmware
 - [stm32-mqtt-onnet4G](https://github.com/NewNoob2002/stm32-mqtt-onnet4G) — net project of stm32
   - `C` · ⭐ 1 · 🍴 0 · updated `2023-07-23`
 
-- [DeviceTool](https://github.com/NewNoob2002/DeviceTool) — No description yet.
-  - `Go` · ⭐ 0 · 🍴 0 · updated `2026-12-23`
+- [RTK_Main](https://github.com/NewNoob2002/RTK_Main) — No description yet.
+  - `C++` · ⭐ 0 · 🍴 0 · updated `2026-12-24`
 
 <!-- AUTO-GENERATED-PROJECTS:END -->
 
@@ -105,7 +105,7 @@ GNSS receiver firmware
 
 | Item | Value |
 | --- | ---: |
-| Public repositories | 63 |
+| Public repositories | 68 |
 | Featured repositories | 33 |
 | Total stars | 7 |
 | Total forks | 1 |
@@ -116,7 +116,7 @@ GNSS receiver firmware
 
 **Focus:** Embedded firmware · GNSS / RTK · MCU · RTOS · Linux tooling
 
-_Last updated: 2026-12-23 06:02 UTC_
+_Last updated: 2026-12-24 06:07 UTC_
 
 <!-- AUTO-GENERATED-STATS:END -->
 
