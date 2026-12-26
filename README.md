@@ -83,9 +83,6 @@ GNSS receiver firmware
 - [GNSS_Panel](https://github.com/NewNoob2002/GNSS_Panel) — No description yet.
   - `C++` · ⭐ 1 · 🍴 0 · updated `2026-12-23`
 
-- [embedSkills](https://github.com/NewNoob2002/embedSkills) — No description yet.
-  - `Python` · ⭐ 1 · 🍴 0 · updated `2026-07-27`
-
 - [NEMA2000_ESP](https://github.com/NewNoob2002/NEMA2000_ESP) — No description yet.
   - `C++` · ⭐ 1 · 🍴 0 · updated `2026-06-30`
 
@@ -94,6 +91,9 @@ GNSS receiver firmware
 
 - [RTK_Main](https://github.com/NewNoob2002/RTK_Main) — No description yet.
   - `C++` · ⭐ 0 · 🍴 0 · updated `2026-12-25`
+
+- [X-CAN](https://github.com/NewNoob2002/X-CAN) — No description yet.
+  - `C` · ⭐ 0 · 🍴 0 · updated `2026-12-25`
 
 <!-- AUTO-GENERATED-PROJECTS:END -->
 
@@ -105,18 +105,18 @@ GNSS receiver firmware
 
 | Item | Value |
 | --- | ---: |
-| Public repositories | 68 |
-| Featured repositories | 33 |
-| Total stars | 7 |
+| Public repositories | 38 |
+| Featured repositories | 20 |
+| Total stars | 6 |
 | Total forks | 1 |
 | Followers | 4 |
 | Following | 22 |
 
-**Main languages:** C, Python, C++, Makefile, Go
+**Main languages:** C, C++, Python, Makefile, Go
 
 **Focus:** Embedded firmware · GNSS / RTK · MCU · RTOS · Linux tooling
 
-_Last updated: 2026-12-25 06:02 UTC_
+_Last updated: 2026-12-26 05:55 UTC_
 
 <!-- AUTO-GENERATED-STATS:END -->
 
