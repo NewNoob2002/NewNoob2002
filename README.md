@@ -81,7 +81,7 @@ GNSS receiver firmware
   - `Makefile` · ⭐ 3 · 🍴 1 · updated `2023-08-22`
 
 - [GNSS_Panel](https://github.com/NewNoob2002/GNSS_Panel) — No description yet.
-  - `C++` · ⭐ 1 · 🍴 0 · updated `2026-12-23`
+  - `C++` · ⭐ 1 · 🍴 0 · updated `2026-12-29`
 
 - [NEMA2000_ESP](https://github.com/NewNoob2002/NEMA2000_ESP) — No description yet.
   - `C++` · ⭐ 1 · 🍴 0 · updated `2026-06-30`
@@ -89,11 +89,11 @@ GNSS receiver firmware
 - [stm32-mqtt-onnet4G](https://github.com/NewNoob2002/stm32-mqtt-onnet4G) — net project of stm32
   - `C` · ⭐ 1 · 🍴 0 · updated `2023-07-23`
 
-- [DeviceTool](https://github.com/NewNoob2002/DeviceTool) — No description yet.
-  - `Go` · ⭐ 0 · 🍴 0 · updated `2026-12-28`
+- [RTK_Main](https://github.com/NewNoob2002/RTK_Main) — No description yet.
+  - `C++` · ⭐ 0 · 🍴 0 · updated `2026-12-29`
 
 - [X-CAN](https://github.com/NewNoob2002/X-CAN) — No description yet.
-  - `C` · ⭐ 0 · 🍴 0 · updated `2026-12-28`
+  - `C` · ⭐ 0 · 🍴 0 · updated `2026-12-29`
 
 <!-- AUTO-GENERATED-PROJECTS:END -->
 
@@ -116,7 +116,7 @@ GNSS receiver firmware
 
 **Focus:** Embedded firmware · GNSS / RTK · MCU · RTOS · Linux tooling
 
-_Last updated: 2026-12-28 06:38 UTC_
+_Last updated: 2026-12-29 07:10 UTC_
 
 <!-- AUTO-GENERATED-STATS:END -->
 
